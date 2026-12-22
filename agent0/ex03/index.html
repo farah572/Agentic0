@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Fire‑kissed Sourdough Returns to Main Street Bakery**</p>
+            <br>
+            <p>After three months of dust‑filled renovation, Main Street Bakery flung open its doors last week, unveiling a gleaming wood‑fired oven that promises crusts with a whisper of flame. The grand reopening turned into an impromptu block party when the oven’s thermostat stalled, and the staff handed out warm test loaves to every curious neighbor gathered on the sidewalk.</p>
+            <br>
+            <p>The renovation was as much about preserving heritage as it was about modernizing. Owner Maya Patel and her brother Luis kept their grandfather’s sourdough starter alive, letting it rise in the new stone‑lined oven that glows like a hearth from a bygone era. While the sourdough took center stage, the bakery also introduced two seasonal pastries—a cinnamon‑spiced swirl and a honey‑drizzled almond tart—crafted with honey harvested from a nearby apiary.</p>
+            <br>
+            <p>When the thermostat hiccuped forty minutes into the opening hour, the kitchen crew didn’t panic. Instead, they rolled out fresh, still‑warm loaves onto the curb, inviting the waiting crowd to break bread together. “It felt like we were sharing a piece of the oven’s soul before it even got its first proper bake,” Maya laughed, watching strangers become neighbors over a bite of crisp, tangy dough.</p>
+            <br>
+            <p>The bakery’s new chapter is already buzzing with plans: weekly sourdough workshops, a rotating roster of local jam makers, and a summer series of open‑fire cooking demos. For a place built on family recipes and community spirit, the mishap turned into a perfect reminder that good bread is only half the story—the people who gather around it are the rest.</p>
+            <br>
+            <p>> “We wanted this oven to be more than a tool; we wanted it to be a hearth that pulls the whole block in, especially when things don’t go exactly as planned,” Maya says, wiping flour from her hands and smiling at the line of satisfied customers still clutching their free loaves.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Family Bakery Reopens After Renovation; Thermostat Failure Sparks Neighborhood Distribution of Test Loaves**</p>
+            <br>
+            <p>The quiet, family‑run bakery reopened last week following a three‑month renovation that installed a new wood‑fired oven. The owners preserved their grandfather’s sourdough recipe while introducing two seasonal pastries made with cinnamon and local honey. Opening day was complicated by a forty‑minute failure of the oven’s thermostat.</p>
+            <br>
+            <p>The renovation was completed on schedule, and the wood‑fired oven was presented as the centerpiece of the reopening. Management emphasized that the retention of the ancestral sourdough formula represents a continuity of culinary heritage despite the modernization of the baking equipment.</p>
+            <br>
+            <p>In addition to the traditional loaf, the bakery announced the addition of two seasonal pastries, each incorporating cinnamon and honey harvested from nearby apiaries. The inclusion of these items was described as a strategic diversification of the menu in response to evolving consumer preferences.</p>
+            <br>
+            <p>During the inaugural service, the oven’s thermostat ceased to function for precisely forty minutes. Rather than suspend operations, staff elected to transform the interruption into a coordinated neighborhood gathering, distributing free warm test loaves to every individual waiting outside the premises.</p>
+            <br>
+            <p>*“We approached the thermostat malfunction with the same discipline we apply to any emergency, and the distribution of test loaves was a necessary measure to maintain public confidence,”* said the bakery’s co‑owner.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

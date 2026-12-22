@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>*Back to the Hearth: How a Family’s Old‑World Sourdough Found New Life in a Wood‑Fired Oven*</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>When the doors of the little bakery on Maple Street swung open after a three‑month makeover, the scent of fresh‑baked sourdough mingled with the sweet whisper of cinnamon‑spiced honey pastries, reminding the neighborhood why this place feels like home. A hiccup with the new wood‑fired oven’s thermostat turned a 40‑minute delay into an impromptu street‑side gathering, as the owners handed out warm test loaves to every curious passerby. In that spontaneous moment, the bakery’s legacy—rooted in a grandfather’s cherished recipe—proved that good bread, good people, and a dash of community spirit are the best ingredients of all.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
