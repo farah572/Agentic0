@@ -71,6 +71,9 @@ It captures the emotional heart of the story—turning a simple equipment failur
 **What I would change:**
 I would add a strict word-count limit (such as 3 to 6 words) to the third prompt so the titles feel like real magazine headlines rather than full summaries. I would also ask the AI to avoid cliché words like "magic" and ask for different angles instead of repeating the oven story.
 
+**difference between the system prompt and the user prompt:**
+The system prompt sets the AI's hidden background instructions, role, and rules, while the user prompt is the actual question or request you type in to interact with it.
+
 ## API Prompts
 <!--
     Fill this section in Exercise 02.
@@ -113,8 +116,6 @@ When the doors of the little brick bakery on Maple Street swung open after three
 **What surprised me:**
 I was surprised by how quickly the script sent my prompt and automatically turned the AI's text into a styled webpage (index.html) without any copying and pasting. I also noticed that working through code feels much more structured and repeatable than chatting in a browser.
 
-**difference between the system prompt and the user prompt:**
-The system prompt sets the AI's hidden background instructions, role, and rules, while the user prompt is the actual question or request you type in to interact with it.
 ---
 
 ## Full Article Prompt
@@ -124,15 +125,54 @@ The system prompt sets the AI's hidden background instructions, role, and rules,
 -->
 
 **Serious version prompt:**
-(paste here)
+USER_PROMPT_SERIOUS = """
+Here is the event to cover:
+
+A quiet family-run bakery reopened last week after a three-month
+renovation with a new wood-fired oven. The owners kept their
+grandfather's sourdough recipe while adding two seasonal pastries
+made with cinnamon and local honey. On opening day, the oven's
+thermostat broke for forty minutes, so the staff turned the delay into
+a neighborhood reunion by handing out free warm test loaves to
+everyone waiting outside.
+
+Write a complete front-page article in my journalist style containing:
+- A title: punchy, specific, under 10 words, and no clichés.
+- An introduction: 2 to 3 sentences that hook the reader with the core news fact.
+- A body: 3 to 4 short paragraphs telling the full story clearly.
+- A closing quote: from one of the owners or bakers, introduced naturally.
+
+Tone: warm. Match my journalist persona exactly.
+"""
 
 **Satirical version prompt:**
-(paste here)
+USER_PROMPT_SATIRICAL = """
+Here is the exact same event:
+
+A quiet family-run bakery reopened last week after a three-month
+renovation with a new wood-fired oven. The owners kept their
+grandfather's sourdough recipe while adding two seasonal pastries
+made with cinnamon and local honey. On opening day, the oven's
+thermostat broke for forty minutes, so the staff turned the delay into
+a neighborhood reunion by handing out free warm test loaves to
+everyone waiting outside.
+
+Rewrite this as a dry, deadpan satirical article while keeping all the exact same facts. Follow these rules:
+- Treat minor details (like the 40-minute thermostat failure, free test loaves, and cinnamon-honey pastries) with overly serious, dramatic gravity as if reporting a historic crisis or major diplomatic event.
+- Keep the tone completely straight-faced—do NOT explain the joke, do NOT use exclamation marks, and do NOT sound goofy.
+- Include the exact same structure:
+  - A title: deadpan and specific.
+  - An introduction: 2 to 3 sentences.
+  - A body: 3 to 4 short paragraphs.
+  - A closing quote: from someone involved in the event, delivered with absurd seriousness.
+  The satire comes from tone and framing only — do not change any facts.
+
+"""
 
 **What changed between the two:**
-(your explanation)
+the event facts and the four-part article structure (title, 2–3 sentence intro, 3–4 short body paragraphs, and closing quote) stayed identical, while the tone and framing completely changed. The serious version asks for Tina Zaid's warm, honest reporting style focused on the core news and neighborhood connection. The satirical version flips the instructions to dry, deadpan satire—telling the AI to treat minor details (like the 40-minute thermostat failure and free test loaves) with overly serious, historic gravity, keep a straight face without exclamation marks or goofiness, and deliver the closing quote with absurd seriousness.
 
 **3 tips for a colleague:**
-1. (tip one)
-2. (tip two)
-3. (tip three)
+1. **Lock the structure and length:** Always specify the exact sections you need (headline word limit, 2–3 sentence intro, 3–4 short body paragraphs, closing quote) so the AI delivers a publishable article instead of a messy wall of text.
+2. **Tell the AI what NOT to do:** Add clear negative rules—like banning clichés, exclamation marks, and invented details (such as fake street names)—so the copy stays grounded, credible, and in the exact tone you want.
+3. **Separate identity from the task:** Keep your journalist's permanent voice and background in `SYSTEM_PROMPT`, and put each story's facts, constraints, and tone shifts (like serious vs. deadpan satire) inside `USER_PROMPT`.
