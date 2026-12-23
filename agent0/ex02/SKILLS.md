@@ -114,7 +114,8 @@ When the doors of the little brick bakery on Maple Street swung open after three
 I was surprised by how quickly the script sent my prompt and automatically turned the AI's text into a styled webpage (index.html) without any copying and pasting. I also noticed that working through code feels much more structured and repeatable than chatting in a browser.
 
 ---
-
+**difference between the system prompt and the user prompt:**
+The system prompt sets the AI's hidden background instructions, role, and rules, while the user prompt is the actual question or request you type in to interact with it.
 ## Full Article Prompt
 <!--
     Fill this section in Exercise 03.
